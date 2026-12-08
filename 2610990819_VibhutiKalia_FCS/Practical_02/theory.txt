@@ -1,0 +1,20 @@
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 02
+Title: Basic Linux Commands: Navigation, File Manipulation and Viewing
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To execute basic Linux commands for navigation, file manipulation, and viewing.
+
+Theory:
+Linux provides command-line utilities to navigate directories and manage files.
+- pwd displays the present working directory.
+- ls lists files and directories; ls -l gives a detailed listing.
+- cd changes the current directory.
+- cp copies files.
+- mv moves or renames files.
+- cat displays file contents.
+- less views file contents page by page.
+- whereis locates binary, source, and manual files.
+- whatis gives a short description of a command.
+
+Result: Basic Linux navigation, file manipulation, and viewing commands were practiced.

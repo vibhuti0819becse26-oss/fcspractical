@@ -1,0 +1,25 @@
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 04
+Title: Basic and User Status Commands
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To execute basic and user-status commands such as su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, and clear.
+
+Theory:
+These commands provide information about the current user, logged-in users, system, memory, date, terminal, and command help.
+- whoami displays the current username; who lists logged-in users.
+- id displays user and group IDs.
+- uname displays operating-system information.
+- uptime shows how long the system has been running.
+- free displays memory usage.
+- tty displays the terminal name.
+- cal and date display calendar and date/time.
+- hostname displays the system name.
+- history displays previously entered commands.
+- man and help provide command documentation.
+- sudo runs an authorized command with elevated privileges.
+- clear clears the terminal display.
+- su switches user when authorized.
+- reboot restarts the system; use only when instructed and permitted.
+
+Result: Basic user-status and system-information commands were studied.

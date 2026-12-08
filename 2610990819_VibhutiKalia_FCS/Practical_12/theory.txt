@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 12
+Title: Virtualization and Virtual Machine Usage
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Theory:
+Virtualization allows one physical computer to host multiple virtual environments. A hypervisor creates and manages virtual machines.
+- Type 1 hypervisor runs directly on physical hardware.
+- Type 2 hypervisor runs on top of a host operating system.
+A VM can be configured with virtual CPU, memory, disk, operating system, and network resources. The guest operating system runs inside the VM, while the host operating system runs on the physical computer.
+
+Activity:
+In an instructor-approved environment, inspect VM settings, start the VM, run basic commands, and shut it down safely.
+
+Result: Virtualization concepts, VM configuration, and basic VM usage were studied.

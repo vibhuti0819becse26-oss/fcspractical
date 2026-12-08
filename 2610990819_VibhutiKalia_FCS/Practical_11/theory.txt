@@ -1,0 +1,22 @@
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 11
+Title: Cloud-Based Virtual Machine and Basic Linux Operations
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Theory:
+A virtual machine (VM) is a software-based computer that runs an operating system using virtualized resources. Cloud platforms allow users to configure CPU, memory, storage, and networking for a VM.
+
+General VM workflow:
+1. Open an authorized cloud learning environment.
+2. Select a virtual machine service and operating-system image.
+3. Review CPU, memory, storage, and network settings.
+4. Review access permissions and estimated cost.
+5. Create the VM only when authorized by the instructor.
+6. Connect using authorized credentials.
+
+Linux commands:
+whoami, hostname, uname -a, pwd, ls, free -h, df -h.
+
+Result: Cloud VM configuration steps and basic Linux operations on a VM were studied.

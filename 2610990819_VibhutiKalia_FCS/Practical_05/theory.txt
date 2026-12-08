@@ -1,0 +1,19 @@
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 05
+Title: Process Management Using fork, exec and wait
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To write programs to create and manage processes using system calls such as fork(), exec(), and wait(), and study parent-child relationships and process lifecycle behaviour in Linux.
+
+Theory:
+A process is a program in execution.
+- fork() creates a child process.
+- fork() returns a negative value on failure, zero in the child, and the child process ID in the parent.
+- exec() replaces the current process image with another program.
+- wait() allows the parent process to wait for a child process to finish.
+The program creates a child, runs the ls command in the child using exec, and makes the parent wait.
+
+Compile: gcc code.c -o process
+Run: ./process
+
+Result: Process creation, execution, and parent-child synchronization were demonstrated.

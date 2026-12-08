@@ -1,0 +1,20 @@
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 06
+Title: Linux Memory Management: free, vmstat, malloc and sbrk
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To implement Linux memory-management commands and study memory allocation using malloc() and sbrk(), and analyze how memory is allocated and utilized by running processes.
+
+Theory:
+Memory management is the operating system function that allocates and tracks memory used by processes.
+- free displays used and available memory.
+- vmstat reports memory, process, I/O, and CPU statistics.
+- malloc() dynamically allocates a requested block of memory and returns a pointer.
+- free() releases memory allocated using malloc().
+- sbrk() is a low-level, legacy interface historically used to adjust a process data segment; it is not recommended for normal modern application code.
+
+Compile: gcc code.c -o memory
+Run: ./memory
+Commands: free -h, vmstat
+
+Result: Linux memory-inspection commands and dynamic memory allocation were studied.

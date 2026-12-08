@@ -1,0 +1,23 @@
+Name: Vibhuti Kalia
+Roll No: 2610990819
+Practical 10 (Labs 22-23): Cloud Computing
+
+Cloud computing provides computing services such as servers, storage,
+databases, networking, and software over the internet.
+
+Service models:
+1. IaaS - Infrastructure as a Service.
+2. PaaS - Platform as a Service.
+3. SaaS - Software as a Service.
+
+Deployment models:
+1. Public cloud
+2. Private cloud
+3. Hybrid cloud
+4. Community cloud
+
+Activity:
+Explore an authorized cloud learning page and identify examples of
+compute, storage, networking, and security services.
+Record each service name and its purpose.
+Do not create paid resources without instructor authorization.
