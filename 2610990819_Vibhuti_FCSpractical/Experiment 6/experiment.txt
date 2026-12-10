@@ -1,0 +1,60 @@
+EXPERIMENT 6
+
+===== THEORY =====
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 06
+Title: Linux Memory Management: free, vmstat, malloc and sbrk
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To implement Linux memory-management commands and study memory allocation using malloc() and sbrk(), and analyze how memory is allocated and utilized by running processes.
+
+Theory:
+Memory management is the operating system function that allocates and tracks memory used by processes.
+- free displays used and available memory.
+- vmstat reports memory, process, I/O, and CPU statistics.
+- malloc() dynamically allocates a requested block of memory and returns a pointer.
+- free() releases memory allocated using malloc().
+- sbrk() is a low-level, legacy interface historically used to adjust a process data segment; it is not recommended for normal modern application code.
+
+Compile: gcc code.c -o memory
+Run: ./memory
+Commands: free -h, vmstat
+
+Result: Linux memory-inspection commands and dynamic memory allocation were studied.
+
+===== CODE (code.c) =====
+/* Name: Vibhuti Kalia
+   Roll No: 2610990819
+   Practical 06 (Labs 11-13): Linux memory management.
+   Standard C dynamic allocation is demonstrated with malloc().
+   sbrk() is a low-level legacy interface and is not recommended
+   for ordinary application memory management. */
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void)
+{
+    int *ptr = malloc(5 * sizeof(int));
+
+    if (ptr == NULL) {
+        printf("Memory allocation failed\n");
+        return 1;
+    }
+
+    for (int i = 0; i < 5; i++) {
+        ptr[i] = (i + 1) * 10;
+        printf("%d ", ptr[i]);
+    }
+
+    printf("\n");
+    free(ptr);
+    return 0;
+}
+
+/* Compile: gcc code.c -o memory
+   Run: ./memory
+
+   Linux memory inspection commands:
+   free -h
+   vmstat
+*/

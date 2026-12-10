@@ -1,0 +1,36 @@
+EXPERIMENT 3
+
+===== THEORY =====
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 03
+Title: Directory-Oriented Commands
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To execute directory-oriented Linux commands and their options.
+
+Theory:
+Directories organize files in a hierarchical structure.
+- pwd displays the current directory path.
+- mkdir creates a directory.
+- mkdir -p creates parent and child directories when needed.
+- cd changes the current directory.
+- rmdir removes an empty directory.
+- ls -la displays detailed information, including hidden files.
+
+Result: Directory creation, navigation, and listing commands were studied.
+
+===== CODE (code.sh) =====
+#!/bin/bash
+# Name: Vibhuti Kalia
+# Roll No: 2610990819
+# Practical 03 (Labs 5-6): Directory-oriented commands.
+
+pwd
+mkdir -p FCS_Demo/Child
+cd FCS_Demo
+pwd
+ls -la
+cd Child
+pwd
+cd ../..
+ls

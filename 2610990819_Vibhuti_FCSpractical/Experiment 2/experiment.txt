@@ -1,0 +1,49 @@
+EXPERIMENT 2
+
+===== THEORY =====
+FUNDAMENTALS OF COMPUTER SCIENCE - PRACTICAL 02
+Title: Basic Linux Commands: Navigation, File Manipulation and Viewing
+Name: Vibhuti Kalia
+Roll No: 2610990819
+
+Aim: To execute basic Linux commands for navigation, file manipulation, and viewing.
+
+Theory:
+Linux provides command-line utilities to navigate directories and manage files.
+- pwd displays the present working directory.
+- ls lists files and directories; ls -l gives a detailed listing.
+- cd changes the current directory.
+- cp copies files.
+- mv moves or renames files.
+- cat displays file contents.
+- less views file contents page by page.
+- whereis locates binary, source, and manual files.
+- whatis gives a short description of a command.
+
+Result: Basic Linux navigation, file manipulation, and viewing commands were practiced.
+
+===== CODE (code.sh) =====
+#!/bin/bash
+# Name: Vibhuti Kalia
+# Roll No: 2610990819
+# Practical 02 (Labs 3-4): Basic Linux commands.
+
+# Navigation
+pwd
+ls
+ls -l
+cd ..
+
+# File creation and viewing
+mkdir -p lab02_demo
+cd lab02_demo
+printf "FCS Linux practical\n" > sample.txt
+cat sample.txt
+less sample.txt
+
+# Copy, move/rename and locate command information
+cp sample.txt copy.txt
+mv copy.txt renamed.txt
+whereis ls
+whatis ls
+ls -la
